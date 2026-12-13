@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="Overwatch_Banner.png" width="500" alt="Overwatch Banner">
-</p>
+<img width="1920" height="1080" alt="Overwatch_Banner_v2" src="https://github.com/user-attachments/assets/27417f97-edd8-4be8-a3b0-f1fc375a1c24" />
+
 
 OVERWATCH - Server Admin Toolkit
 Tiered admin tooling for Arma Reforger dedicated servers. Permissions are keyed to Bohemia identity UIDs and checked server-side, so a client cannot exceed its tier.
